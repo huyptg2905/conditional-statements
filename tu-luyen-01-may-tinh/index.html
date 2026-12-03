@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy Tính</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Máy Tính</h1>
+    <p>
+        <label for="number1">Nhập số thứ nhất:</label>
+        <input type="number" id="number1" step="1">
+        <label for="number2">Nhập số thứ hai:</label>
+        <input type="number" id="number2" step="1">
+        <label for="pheptinh">Phép tính:</label>
+        <select id="pheptinh" name="pheptinh">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+            <option value="%">%</option>
+        </select>
+    </p>
+    <button type="button" id="btn-calculate">Tính</button>
+    <p id="result"></p>
+</body>
+
+</html>
